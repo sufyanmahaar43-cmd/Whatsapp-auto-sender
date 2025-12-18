@@ -1,0 +1,32 @@
+{
+  "name": "whatsapp-auto-sender",
+  "version": "1.0.0",
+  "description": "WhatsApp Bot for Web Hosting",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "latest",
+    "@hapi/boom": "latest",
+    "express": "^4.18.2",
+    "pino": "latest",
+    "qrcode-terminal": "^0.12.0"
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
